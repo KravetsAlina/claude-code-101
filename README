@@ -1,5 +1,3 @@
-// npx tsx index.ts
-
 // npx playwright test --project=chromium --headed
 
 // /reload-skills
